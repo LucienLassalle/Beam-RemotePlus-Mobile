@@ -20,7 +20,7 @@ dependencies:
   # Accelerometer for tilt steering
   sensors_plus: ^7.1.1
   # Runtime camera permission (Android 6+)
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
   # Wi-Fi broadcast address for discovery
   network_info_plus: ^8.2.2
   # Phone name sent during pairing (shown in game, local multiplayer)
